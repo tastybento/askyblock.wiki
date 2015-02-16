@@ -1,0 +1,72 @@
+== A SkyBlock ==
+{{http://dev.bukkit.org/media/images/77/296/A_Skyblock.png|A SkyBlock Starter Island}}
+
+=== Story ===
+You find yourself marooned on an island in the sky with just a cow and a chest of strange items. Don't fall! //Moo!//
+
+=== Languages ===
+* English - built-in
+* German - just swap the locale.yml file with [[http://benchcraft.de/locale.yml|this one here]]. [Credit - [[http://dev.bukkit.org/profiles/ThoLav/|Thomas]]]
+* Spanish - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/locale-yml-in-spanish-es-es/|locale.yml file]] - [Credit - [[http://dev.bukkit.org/profiles/follet2004/|follet2004]]] & ElectricBump from the Limbocraft Network
+* Brazilian Portuguese - [[http://tinyurl.com/pagqgqv|locale.yml file]] - Credit - [[http://dev.bukkit.org/profiles/ebaldino/|ebaldino]]
+* Portuguese - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/portuguese-locale-yml/|locale.yml]] - Credit - PTsandro, Minecraft Universe
+* Polish - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/polish-locale-yml-pl-pl/|locale.yml]] - Credit: [[http://dev.bukkit.org/profiles/Akan0/|Akan0]]
+* Simplified Chinese - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/locale-yml-in-simplified-chinese-zh-cn/|locale.yml]] - Credit: 千飞夏 Game ID：Miku_Snow 
+* French - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/locale-yml-in-french-fr-fr/|locale.yml]] - Credit: [[http://dev.bukkit.org/profiles/MrSheepSheep/|MrSheepSheep]] Previous credit: [[http://dev.bukkit.org/profiles/elstringer/|elstringer]][[http://dev.bukkit.org/profiles/elstringer/|elstringer]]
+* Korean - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/korean-locale-yml-ko-kr/|locale.yml]] - Credit: [[http://dev.bukkit.org/profiles/wolfwork/|wolfwork]]
+* Turkish -[[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/turkish-locale-files/| locale file set]]. Credit [[http://dev.bukkit.org/profiles/lovegame52/|lovegame52]]
+* Italian - [[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/italian-locale-yml-it-it/|locale.yml]] - Credit: [[http://dev.bukkit.org/profiles/xion87/|xion87]]
+
+=== Features ===
+* Turn-key skyblock - just install and you're done
+* Highly customizable!
+* Based on my [[http://dev.bukkit.org/bukkit-plugins/acidisland/|AcidIsland plugin]] - try that too if your players want another challenge!
+* Fun customizable challenges to complete
+* Minishop for players to buy and sell
+* Warping via Welcome Warp Signs
+* [[http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-level-calculation/|Island level ranking system - based on block values]]
+* Supports island schematics and per-permission schematics. [[http://dev.bukkit.org/bukkit-plugins/acidisland/pages/schematics-how-to/|See here for HowTo.]]
+* Initial chest items can be customized [[http://dev.bukkit.org/bukkit-plugins/acidisland/pages/chest-items-how-to/|See here for HowTo.]]
+* The Nether! Integrated in - portals link to islands. Nether spawn is protected.
+* Offline players get team information on what their team mates did while they were away
+* Players kicked while they were offline are told what happened when they next log in
+* API available for other plugins to access!
+
+==[[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/set-up-and-installation/|Click Here For Set Up and Installation]]==
+
+==[[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/commands/|Click Here For Commands]]==
+
+==[[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/permissions/|Click Here For Permissions]]==
+
+==[[http://tastybento.github.io/askyblock/|ASkyBlock API Javadocs for developers]]==
+
+==[[http://dev.bukkit.org/bukkit-plugins/skyblock/pages/frequently-asked-questions-faq/| FAQ]] ==
+Look at the FAQ if you have a question!
+
+== To Do ==
+* [[http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/?type=e|See the list here and vote!]]
+
+== Source ==
+[[https://github.com/tastybento/askyblock|Source code can be found here.]]
+
+== Stats Disclosure ==
+This plugin utilizes a plugin metrics system, which means that the following information is collected and sent to mcstats.org:
+
+* A unique identifier
+* The server's version of Java
+* Whether the server is in offline or online mode
+* The plugin's version
+* The server's version
+* The OS version/name and architecture
+* The core count for the CPU
+* The number of players online
+* The Metrics version
+
+Visit mcstats.org if you would like to learn more about the stats collected.
+**Go into /plugins/PluginMetrics/config.yml to disable stat collecting if you wish.**
+
+== Problems or New Feature Ideas? ==
+[[http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/|Please check here]] to see if this problem or idea is already posted. If not, [[http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/|post a ticket here]] so it can be tracked. Try to leave comments section clear. Thanks!
+
+== Donations ==
+[[https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fskyblock%2F&cn=Add+special+instructions+to+the+addon+author%28s%29&business=mobilemediaguru%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fskyblock%2F&lc=US&item_name=A+Skyblock+%28from+Bukkit.org%29&cmd=_donations&rm=1&no_shipping=1&currency_code=USD|Donations are more than welcome]] - you won't believe how much tea and coffee goes into plugin development! Donations show you care and I accept anything because it motivates me a lot. Thanks in advance!
