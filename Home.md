@@ -1,7 +1,7 @@
-[SIZE=5]**A SkyBlock**[/SIZE]
+# A SkyBlock
 ![](http://dev.bukkit.org/media/images/77/296/A_Skyblock.png)
 
-[SIZE=4]**Story**[/SIZE]
+## Story
 You find yourself marooned on an island in the sky with just a cow and a chest of strange items. Don't fall! [I]Moo![/I]
 
 [SIZE=4]**Languages - just swap the locale.yml file:**[/SIZE]
