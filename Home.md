@@ -145,7 +145,8 @@ and if you want to use the control panel:
 **If island protection or commands are not working check your permissions before requesting help!**
 
 Full list:
-`  askyblock.*:
+`
+    askyblock.*:
     children:
       askyblock.island.*:
         children:
@@ -299,5 +300,5 @@ The safety of a warp is checked to a certain extent, but it's possible for playe
 
 [See the list here and vote!]('http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/?type=e')
 
-[SIZE=5]**Problems or New Feature Ideas?**[/SIZE]
-[Please check here]('http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/') to see if this problem or idea is already posted. If not, [post a ticket here]('http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/') so it can be tracked.
+##Problems or New Feature Ideas?
+[Please check here]('http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/') to see if this problem or idea is already posted. If not, [post a ticket here]('http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/') so it can be tracked or on GitHub.
