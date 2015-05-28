@@ -2,7 +2,7 @@
 ![](http://dev.bukkit.org/media/images/77/296/A_Skyblock.png)
 
 ## Story
-You find yourself marooned on an island in the sky with just a cow and a chest of strange items. Don't fall! [I]Moo![/I]
+You find yourself marooned on an island in the sky with just a cow and a chest of strange items. Don't fall! *Moo!*
 
 ## Features
 
@@ -73,79 +73,80 @@ Some recommendations to improve game play:
 ###Player Commands
 A Skyblock accepts the following commands that can be **/island**, **/as** or **/is**:
 
-* /island - generates a new island or teleports the player to their island, home location or the team island (Note this can also be set to open up the control panel GUI instead)
-* /island go - teleports to the island
-* /island help - shows help text
-* /island cp or control panel - shows a GUI with useful commands so players do not have to type
-* /island reset or restart - restarts an island. There is a cool down timer and limits on this so that players do not abuse it.
-* /island level - ranks the island.
-* /island level <player> - shows the island rank for another player
-* /island top - shows the Top 10 islands by rank
-* /island minishop or ms - displays a shop GUI with different items - admins can customize the contents and prices
-* /island warps - Lists warps that are available via Welcome Warp Signs
-* /island warp <name> - warps to a Welcome Warp Sign. The full name does not have to by typed in (just the first few letters)
-* /island biomes - opens up the biomes GUI
-* /island lock - locks/unlocks an island so visitors cannot enter it.
+* **/island** - generates a new island or teleports the player to their island, home location or the team island (Note this can also be set to open up the control panel GUI instead)
+* **/island go** - teleports to the island
+* **/island help** - shows help text
+* **/island cp** or **controlpanel** - shows a GUI with useful commands so players do not have to type
+* **/island reset** or **restart** - restarts an island. There is a cool down timer and limits on this so that players do not abuse it.
+* **/island level** - ranks the island.
+* **/island level &lt;player&gt;** - shows the island rank for another player
+* **/island top** - shows the Top 10 islands by rank
+* **/island minishop** or **ms** - displays a shop GUI with different items - admins can customize the contents and prices
+* **/island warps** - Lists warps that are available via Welcome Warp Signs
+* **/island warp &lt;name&gt;** - warps to a Welcome Warp Sign. The full name does not have to by typed in (just the first few letters)
+* **/island biomes** - opens up the biomes GUI
+* **/island lock** - locks/unlocks an island so visitors cannot enter it.
 
 ###Team-related Commands
 
-* /island invite - Invite a player to join your team. You can only invite one person at a time.
-* /island accept or reject - Accepts or rejects an invite. If a player has an island already and accepts, the island will be deleted.
-* /island team - lists info on the team
-* /island leave - leave the team - returns to spawn
-* /island kick or remove <name> - only available for the island owner or leader - removes a team member. If the player is online, all their inventory will drop and they will be sent to spawn. If they are offline, they will get a message when they log in that they have been kicked.
-* /island makeleader <name> - Transfers ownership to a team member. Can only be issued by the leader.
+* **/island invite** - Invite a player to join your team. You can only invite one person at a time.
+* **/island accept** or **reject** - Accepts or rejects an invite. If a player has an island already and accepts, the island will be deleted.
+* **/island team** - lists info on the team
+* **/island leave** - leave the team - returns to spawn
+* **/island kick &lt;name&gt;** or **remove &lt;name&gt;** - only available for the island owner or leader - removes a team member. If the player is online, all their inventory will drop and they will be sent to spawn. If they are offline, they will get a message when they log in that they have been kicked.
+* **/island makeleader &lt;name&gt;** - Transfers ownership to a team member. Can only be issued by the leader.
 
 ###Coop Commands
 
-* /island coop <player> - Give a player coop status (full access) to your island until you leave or expel them.
-* /island expel <player> - Force a player from your island, and remove their coop status if they have it
+* **/island coop &lt;player&gt;** - Give a player coop status (full access) to your island until you leave or expel them.
+* **/island expel &lt;player&gt;** - Force a player from your island, and remove their coop status if they have it
 
 ###Challenges Commands
 **/asc**, **/c,** **/challenge**  or **/challenges** access challenge commands
 
-* /challenge - Shows the GUI for challenges available to the player.
-* /challenge complete or c - attempts to complete a challenge, or just click in the GUI
+* **/challenge** - Shows the GUI for challenges available to the player.
+* **/challenge complete** or **c** - attempts to complete a challenge, or just click in the GUI
 
 ###Admin Commands
 Access via **/asadmin** command:
 
 ####Console And Game Available Commands
 
-* /is level <player> - forces a level calculation of a player's island - must be Op.
-* /asadmin reload - reloads all the configuration files. Use this if you have edited the .yml files.
-* /asadmin delete <player> - deletes a player's island. 100% permanent, no undo - *warning*
-* /asadmin completechallenge <challengename> <player> - completes an individual challenge for a player
-* /asadmin resetchallenge <challengename> <player> - resets a challenge for a player
-* /asadmin resetallchallenges <player> - clears all challenges for a player
-* /asadmin purge [TimeInDays] - *warning* very dangerous command. Will remove all old/unused islands where the player has not logged in for X number of days. Strongly recommend you back up the world first and run when no players are online.
-* /asadmin info <player> - Displays a lot of info on a player, including their challenge completion status, their island bedrock location, etc.
-* /asadmin topten - Regenerates the top ten list if it is out of sync - this runs through all player files and finds out the island levels from them. It will not recalculate island levels - this command should never need to be run. Recommend to run /is level <player> instead.
-* /asadmin unregister <player> - removes the player from the island without deleting the island blocks
+* **/is level &lt;player&gt;** - forces a level calculation of a player's island - must be Op.
+* **/asadmin reload** - reloads all the configuration files. Use this if you have edited the .yml files.
+* **/asadmin delete &lt;player&gt;** - deletes a player's island. 100% permanent, no undo - *warning*
+* **/asadmin completechallenge &lt;challengename&gt; &lt;player&gt;** - completes an individual challenge for a player
+* **/asadmin resetchallenge &lt;challengename&gt; &lt;player&gt;** - resets a challenge for a player
+* **/asadmin resetallchallenges &lt;player&gt;** - clears all challenges for a player
+* **/asadmin purge [TimeInDays]** - *warning* very dangerous command. Will remove all old/unused islands where the player has not logged in for X number of days. Strongly recommend you back up the world first and run when no players are online.
+* **/asadmin info &lt;player&gt;** - Displays a lot of info on a player, including their challenge completion status, their island bedrock location, etc.
+* **/asadmin topten** - Regenerates the top ten list if it is out of sync - this runs through all player files and finds out the island levels from them. It will not recalculate island levels - this command should never need to be run. Recommend to run /is level &lt;player&gt; instead.
+* **/asadmin unregister &lt;player&gt;** - removes the player from the island without deleting the island blocks
 
 ####Game-only command
 
-* /asadmin register <player> - Registers the closest island to <player>. To use, go to an island and execute the command. You should never need this command.
-* /asadmin setspawn - Converts the nearest island to a spawn point that has special rules and protections. Change spawn.yml to set them.
-* /asadmin tp <player> - teleport to a player's island
+* **/asadmin register &lt;player&gt;** - Registers the closest island to **&lt;player&gt;**. To use, go to an island and execute the command. You should never need this command.
+* **/asadmin setspawn** - Converts the nearest island to a spawn point that has special rules and protections. Change spawn.yml to set them.
+* **/asadmin tp &lt;player&gt;** - teleport to a player's island
 
 ##Permissions
 Regular players should typically be given the following:
 
-* askyblock.island.*
-* askyblock.team.create
-* askyblock.team.kick
-* askyblock.team.makeleader
-* askyblock.team.join
+* `askyblock.island.*`
+* `askyblock.team.create`
+* `askyblock.team.kick`
+* `askyblock.team.makeleader`
+* `askyblock.team.join`
 
 and if you want to use the control panel:
 
-* askyblock.island.controlpanel
+* `askyblock.island.controlpanel`
 
 **If island protection or commands are not working check your permissions before requesting help!**
 
 Full list:
-`
+
+```yml
     askyblock.*:
     children:
       askyblock.island.*:
@@ -278,14 +279,14 @@ Full list:
           askyblock.admin.setrange:
             description: Allows setting of island protection range
             default: op
-`
+```
 
 ##Welcome Warp Signs
 Welcome Warp Signs are an easy way for players to make warps. Each player can generate only one warp. They create a warp by placing a sign with the first line [WELCOME] on it. If the warp creation is successful, that line will become green. If there is a problem, it will become red.
 
 **[If you want Welcome Warp Signs for other worlds or just as a stand alone plugin - [download it here]('http://dev.bukkit.org/bukkit-plugins/welcome-warp-signs/')]**
 
-Warps are listed under **/island warps** and are the player's name. Players can warp by typing /island warp <name of warp>.
+Warps are listed under **/island warps** and are the player's name. Players can warp by typing /island warp &lt;name of warp&gt;.
 
 To destroy or remove a warp, the player should destroy or remove the sign.
 
