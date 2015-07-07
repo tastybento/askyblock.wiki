@@ -1,5 +1,5 @@
 == FAQ ==
-Here is a list of frequently asked questions and answers. Feel free to add questions and answers to the comments!
+Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
 === Does this work on 1.7.2? ===
 **No.** The plugin requires UUIDs and is tested from 1.7.9 to the latest version (currently 1.8.7).
