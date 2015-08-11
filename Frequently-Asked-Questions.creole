@@ -281,3 +281,26 @@ GOLD BLOCK,
 ENCHANTMENT TABLE
 ===  300 Value === 
 DIAMOND BLOCK
+
+== How do I give enchanted items to players as a challenge reward? ==
+
+Use the challenge command reward. For example, to give an enchanted book do this:
+**give [player] enchanted_book 1 403 {ench:[{id:<id>,lvl:<lvl>}]}**
+
+**Explanation:**
+* give : just the basic /give command
+* [player] : who you want to give it to - leave as [player] for the name to be used
+* enchanted_book : name of the item you are giving
+* 1 : how much you are giving
+* 403 : data (403 is for enchanted books)
+* {ench:[ ... ]} : now the enchant type comes in
+* id: <id> : Enchant id*
+* lvl: <lvl> : level of enchant
+
+You can find the Enchantment id's [[http://www.minecraftforum.net/forums/minecraft-discussion/creative-mode/365638-enchantment-id-list|here]].
+
+**Example:**
+So let's say I want to give 1 x Protection III book.
+
+**Then use this:**
+give [player] enchanted_book 1 403 {ench:[{id:0,lvl:3}]}
