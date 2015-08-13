@@ -99,31 +99,32 @@ Build down and make a platform that is lower than level 40. Slimes spawn every 1
 # Copy in ASkyBlock.jar to plugins folder
 # Edit server.properties to list ASkyBlock as the world, i.e., 'level-name=ASkyBlock'
 # Edit bukkit.yml to have this at the end (the spaces are VERY important to get right):
-<<code yml>>
+```
 worlds:
   ASkyBlock:
     generator: ASkyBlock
-<</code>>
+```
 
 If you are running the new nether, then you should also add:
 
-<<code yml>>
+```
 worlds:
   ASkyBlock:
     generator: ASkyBlock
   ASkyBlock_nether:
     generator: ASkyBlock
-<</code>>
+```
 
 If you change the name of the world, then change the world name, but NOT the generator name. For example:
 
-<<code yml>>
+```
 worlds:
   SkyBlockWorld:
     generator: ASkyBlock
   SkyBlockWorld_nether:
     generator: ASkyBlock
-<</code>>
+```
+If you are running AcidIsland, just change ASkyBlock to AcidIsland.
 
 # Delete world, world_nether, world_the_end worlds.
 # Run the server
