@@ -7,7 +7,6 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 ## Features
 
 * Turn-key skyblock - just install and you're done
-* [uSkyblock converter can be found here.]('http://www.spigotmc.org/resources/uablockconverter.1256/') [IslandWorld converter here.]('http://www.spigotmc.org/resources/islandworld-to-askyblock-converter.1341/')
 * Fun challenges to complete
 * Highly customizable
 * Minishop for players to buy items
