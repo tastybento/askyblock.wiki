@@ -14,16 +14,16 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 * Customizable biome shop
 * Each player can place a Welcome Warp Sign on their island to enable other players to warp
 * Island level ranking system - [based on block values](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-level-calculation/)
-* Supports custom starter island schematics. [See here for HowTo.]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/schematics-how-to/') Or [here for a video tutorial]('http://youtu.be/IAurS45Uhy4').
-* Initial chest items can be customized [See here for HowTo.]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/chest-items-how-to/')
+* Supports custom starter island schematics. [See here for HowTo.](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/schematics-how-to/) Or [here for a video tutorial](http://youtu.be/IAurS45Uhy4).
+* Initial chest items can be customized [See here for HowTo.](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/chest-items-how-to/)
 * The Nether! Integrated in - portals link to islands. Nether spawn is protected.
 * Offline players get team information on what their team mates did while they were away
-* Based on my [AcidIsland plugin]('http://dev.bukkit.org/bukkit-plugins/acidisland/') - try that too if your players want another challenge!
+* Based on my [AcidIsland plugin](http://dev.bukkit.org/bukkit-plugins/acidisland/) - try that too if your players want another challenge!
 
 ##Set Up and Installation
 ###Required Plugins
 
-* Vault - [make sure you are running the latest version]('http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/')!
+* Vault - [make sure you are running the latest version](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/)!
 * An economy of some kind, e.g. Essentials, etc. - if you have more than one world, run a multi-world economy like Miconomy or use MultiWorldMoney
 
 ###Recommended Plugins
@@ -34,7 +34,7 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 * MultiInv to manage inventories and keep them separate between worlds
 * PermissionsEx to manage groups and permissions
 * MultiWorldMoney to keep money separate among worlds
-* [Greenhouses]('http://dev.bukkit.org/bukkit-plugins/greenhouses/') - enables players to build biome greenhouses for biome farming!
+* [Greenhouses](http://dev.bukkit.org/bukkit-plugins/greenhouses/) - enables players to build biome greenhouses for biome farming!
 
 ###Installation and Configuration
 For upgrading, see release notes.
@@ -46,15 +46,15 @@ For upgrading, see release notes.
 * Open up config.yml and adjust how you like. You *must* set the island distance. I recommend setting it to 200 blocks.
 * Start your server again
 * The plugin will make a folder called ASkyBlock and two worlds ASkyBlock and ASkyBlock_nether.
-* Permissions should be set by default, unless you use a permissions manager. In which case, [set up permissions]('http://dev.bukkit.org/bukkit-plugins/skyblock/pages/permissions/').
+* Permissions should be set by default, unless you use a permissions manager. In which case, [set up permissions](http://dev.bukkit.org/bukkit-plugins/skyblock/pages/permissions/).
 * Log in and type /island to start your island
 
 (The next steps are optional)
-* [Set up your Island Guard settings.]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-guard/')
+* [Set up your Island Guard settings.](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-guard/)
 * Check challenges.yml and change if you like.
 * Use the new island-style nether (see config.yml)
 * Set up your spawn if you'd like to use A Skyblock spawn. Go to a location quite far from other islands and type **/asadmin setspawn**. Then create an island spawn in that location. Use **/asadmin info** in that area to tell you where the spawn coordinates are.
-* Install [Greenhouses]('http://dev.bukkit.org/bukkit-plugins/greenhouses/') - a sister-plugin that enables players to make biome greenhouses (glasshouses).
+* Install [Greenhouses](http://dev.bukkit.org/bukkit-plugins/greenhouses/) - a sister-plugin that enables players to make biome greenhouses (glasshouses).
 * Enter creative mode and build a nether portal on an island
 * Go through it to the Nether
 * In the nether, every player arrives at the same portal, so check that it is reasonably sane. Players will not be able to change around it so you may want to edit blocks, build bridges, etc.
@@ -283,7 +283,7 @@ Full list:
 ##Welcome Warp Signs
 Welcome Warp Signs are an easy way for players to make warps. Each player can generate only one warp. They create a warp by placing a sign with the first line [WELCOME] on it. If the warp creation is successful, that line will become green. If there is a problem, it will become red.
 
-**[If you want Welcome Warp Signs for other worlds or just as a stand alone plugin - [download it here]('http://dev.bukkit.org/bukkit-plugins/welcome-warp-signs/')]**
+**[If you want Welcome Warp Signs for other worlds or just as a stand alone plugin - [download it here](http://dev.bukkit.org/bukkit-plugins/welcome-warp-signs/)]**
 
 Warps are listed under **/island warps** and are the player's name. Players can warp by typing /island warp &lt;name of warp&gt;.
 
@@ -298,7 +298,7 @@ The safety of a warp is checked to a certain extent, but it's possible for playe
 
 ##To Do
 
-[See the list here and vote!]('http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/?type=e')
+[See the list here and vote!](http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/?type=e)
 
 ##Problems or New Feature Ideas?
-[Please check here]('http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/') to see if this problem or idea is already posted. If not, [post a ticket here]('http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/') so it can be tracked or on GitHub.
+[Please check here](http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/) to see if this problem or idea is already posted. If not, [post a ticket here](http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/) so it can be tracked or on GitHub.
