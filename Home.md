@@ -13,7 +13,7 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 * Customizable challenges
 * Customizable biome shop
 * Each player can place a Welcome Warp Sign on their island to enable other players to warp
-* [Island level ranking system - based on block values]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-level-calculation/')
+* Island level ranking system - [based on block values](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-level-calculation/)
 * Supports custom starter island schematics. [See here for HowTo.]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/schematics-how-to/') Or [here for a video tutorial]('http://youtu.be/IAurS45Uhy4').
 * Initial chest items can be customized [See here for HowTo.]('http://dev.bukkit.org/bukkit-plugins/acidisland/pages/chest-items-how-to/')
 * The Nether! Integrated in - portals link to islands. Nether spawn is protected.
