@@ -1,6 +1,9 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
+=== How do I enable enderchests? ===
+Give players the permission **askyblock.craft.enderchest**. This will enable them to make and use enderchests. Note that this means they will be able to share items across worlds unless you have some other plugin to prevent that. This is why they are disabled by default.
+
 === Do entity limits exist in the Nether ===
 No, not yet.
 
