@@ -334,17 +334,17 @@ Quick fix: Set up a spawn elsewhere. Alternatively, edit server.properties and s
 There are two ways - a complete reset, and a reset where you keep your config file.
 
 === Complete reset ===
-1. Stop server
-2. Delete the plugins/askyblock folder. Keep the plugin in the plugins folder.
-3. Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
-4. Restart
+# Stop server
+# Delete the plugins/askyblock folder. Keep the plugin in the plugins folder.
+# Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
+# Restart
 
 === Reset, but keeping config.yml ===
-1. Stop server
-2. Go to the ASkyBlock plugin folder (plugins/askyblock)
-3. Delete the players folder.
-4. Delete the islands.yml, messages.yml, topten.yml files
-5. (Optional) delete the locale folder (if you made any changes to the locale files and want them gone)
-6. (Optional) delete the schematics folder if you want to remove the schematics
-7. Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
-8. Restart
+# Stop server
+# Go to the ASkyBlock plugin folder (plugins/askyblock)
+# Delete the players folder.
+# Delete the islands.yml, messages.yml, topten.yml files
+# (Optional) delete the locale folder (if you made any changes to the locale files and want them gone)
+# (Optional) delete the schematics folder if you want to remove the schematics
+# Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
+# Restart
