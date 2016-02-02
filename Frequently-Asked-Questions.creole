@@ -303,7 +303,7 @@ ENCHANTMENT TABLE
 ===  300 Value === 
 DIAMOND BLOCK
 
-== How do I give enchanted items to players as a challenge reward? ==
+=== How do I give enchanted items to players as a challenge reward? ===
 
 Use the challenge command reward. For example, to give an enchanted book do this:
 **give [player] enchanted_book 1 403 {ench:[{id:<id>,lvl:<lvl>}]}**
@@ -326,20 +326,20 @@ So let's say I want to give 1 x Protection III book.
 **Then use this:**
 give [player] enchanted_book 1 403 {ench:[{id:0,lvl:3}]}
 
-==I start an island and I cannot break any blocks!==
+=== I start an island and I cannot break any blocks!===
 Are you starting a world and the first island is at 0,0? Maybe spawn is being protected by your server or another plugin. Often the area immediately around spawn is protected. If you try to break blocks and you see no error message, this is what is happening.
 Quick fix: Set up a spawn elsewhere. Alternatively, edit server.properties and set spawn protection to zero.
 
-== How do you completely reset the plugin? ==
+=== How do you completely reset the plugin? ===
 There are two ways - a complete reset, and a reset where you keep your config file.
 
-=== Complete reset ===
+==== Complete reset ====
 # Stop server
 # Delete the plugins/askyblock folder. Keep the plugin in the plugins folder.
 # Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
 # Restart
 
-=== Reset, but keeping config.yml ===
+==== Reset, but keeping config.yml ====
 # Stop server
 # Go to the ASkyBlock plugin folder (plugins/askyblock)
 # Delete the players folder.
@@ -348,3 +348,6 @@ There are two ways - a complete reset, and a reset where you keep your config fi
 # (Optional) delete the schematics folder if you want to remove the schematics
 # Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
 # Restart
+
+=== **/asadmin spy** says Unknown command! ===
+In order to use team chat spying, Team chat has to be enabled in the config.yml and the player/mod has to have the **askyblock.mod.spy** permission as well.
