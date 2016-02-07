@@ -1,6 +1,26 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
+== What are the name of the colors for the big new island titles? ==
+V2.9.9 added the ability to set colors for titles, but the colors use names. They are:
+
+            "black",
+            "dark_blue",
+            "dark_green",
+            "dark_aqua",
+            "dark_red",
+            "dark_purple",
+            "gold",
+            "gray",
+            "dark_gray",
+            "blue",
+            "green",
+            "aqua",
+            "red",
+            "light_purple",
+            "yellow",
+            "white"
+
 === How do I enable enderchests? ===
 Give players the permission **askyblock.craft.enderchest**. This will enable them to make and use enderchests. Note that this means they will be able to share items across worlds unless you have some other plugin to prevent that. This is why they are disabled by default.
 
