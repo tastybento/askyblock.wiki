@@ -1,7 +1,7 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
-=== When I do /asadmin info on an island (or /acid info) it says the island is owned, but it is owned. Why? ===
+=== When I do /asadmin info on an island (or /acid info) it says the island is unowned, but it is owned. Why? ===
 In this case, the fundamental problem is that for some reason the registration of the islands broke. The info on islands is stored in islands.yml and if the server crashes, it's possible for this file to not be saved or become corrupted.
 
 Before you fix it, stop the server and backup the ASkyBlock world and Nether and the ASkyBlock plugin folder so you can go back if you need to.
