@@ -1,7 +1,18 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
-== What are the name of the colors for the big new island titles? ==
+=== When I do **/asadmin info** on an island (or **/acid info**) it says the island is owned, but it is owned. Why? ===
+In this case, the fundamental problem is that for some reason the registration of the islands broke. The info on islands is stored in islands.yml and if the server crashes, it's possible for this file to not be saved or become corrupted.
+
+Before you fix it, stop the server and backup the ASkyBlock world and Nether and the ASkyBlock plugin folder so you can go back if you need to.
+
+Then delete islands.yml. (Or move it somewhere). Make sure the server is stopped when you do this because this file is held in memory and will reappear if you delete it when the server is running.
+
+Then restart the server. islands.yml will be rebuilt from the player's info in the players folder. It may take some time depending on how many players you have.
+
+After it's all up and running, go to the islands that were supposedly unowned. They should now be owned. If they are not, then something more weird is going on.
+
+=== What are the name of the colors for the big new island titles? ===
 V2.9.9 added the ability to set colors for titles, but the colors use names. They are:
 
             "black",
