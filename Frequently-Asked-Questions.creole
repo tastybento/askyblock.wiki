@@ -1,6 +1,9 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
+=== Challenge commands do not work! ===
+If you are testing as Op or have the permission askyblock.* or *, make sure you explicitly deny the permission askyblock.command.challengeexempt.
+
 === When I do /asadmin info on an island (or /acid info) it says the island is unowned, but it is owned. Why? ===
 In this case, the fundamental problem is that for some reason the registration of the islands broke. The info on islands is stored in islands.yml and if the server crashes, it's possible for this file to not be saved or become corrupted.
 
