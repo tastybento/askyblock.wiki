@@ -48,7 +48,7 @@ Yes. You can either enable players to have access to the island settings so they
 No, not yet.
 
 === Does this work on 1.7.2 (or 1.6.4, or earlier)? ===
-**No.** The plugin requires UUIDs and is tested from 1.7.9 to the latest version (currently 1.8.8).
+**No.** The plugin requires UUIDs and is tested from 1.7.9 to the latest version (currently 1.9.x).
 
 === How do I turn off or change the title that pops up when people start an island? ===
 Edit locale.yml in the locale folder AND also the other files, like en-US.yml. Look for these items:
