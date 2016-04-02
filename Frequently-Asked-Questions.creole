@@ -78,7 +78,7 @@ Yes. Set it in the config.yml.
 
 
 === When the player changes their biome, it does not change ===
-The biome is updated when the server reloads chunks. Player and team members needs to log out or teleport elsewhere so the chunks will be unloaded and then reload when they return.
+The biome is updated when the server reloads chunks. Player and team members needs to log out or teleport elsewhere so the chunks will be unloaded and then reload when they return. All players in the area need to leave for the chunks to be unloaded and then reloaded by the server. Sorry, this is a server limitation...
 
 === When I do /is it says "This Warp is Not Safe Right Now. Try Again Later." What Is Wrong? ===
 It means that the plugin cannot find a safe spot for your teleport. The plugin tries //really hard// to find a safe place, so this error is quite serious. It is usually caused by one of 3 reasons:
