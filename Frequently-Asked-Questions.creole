@@ -1,6 +1,9 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
+=== How can I put the island level in chat? ===
+Add {ISLAND_LEVEL} to the chat prefix in your chat plugin.
+
 === Challenge commands do not work! ===
 If you are testing as Op or have the permission askyblock.* or *, make sure you explicitly deny the permission askyblock.command.challengeexempt.
 
