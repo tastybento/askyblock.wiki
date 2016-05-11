@@ -14,7 +14,8 @@
   <id>bintray-tastybento-maven-repo</id>
   <name>bintray</name>
   <url>http://dl.bintray.com/tastybento/maven-repo</url>
-</repository>```
+</repository>
+```
 
 
 ## Story
