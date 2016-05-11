@@ -1,6 +1,22 @@
 # A SkyBlock
 ![](http://dev.bukkit.org/media/images/77/296/A_Skyblock.png)
 
+## Maven repository
+````
+<dependency>
+  <groupId>com.wasteofplastic</groupId>
+  <artifactId>askyblock</artifactId>
+  <version>3.0.0.8</version>
+  <type>pom</type>
+</dependency>`
+
+<repository>
+  <id>bintray-tastybento-maven-repo</id>
+  <name>bintray</name>
+  <url>http://dl.bintray.com/tastybento/maven-repo</url>
+</repository>
+`
+
 ## Story
 You find yourself marooned on an island in the sky with just a cow and a chest of strange items. Don't fall! *Moo!*
 
