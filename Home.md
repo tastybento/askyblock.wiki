@@ -2,7 +2,8 @@
 ![](http://dev.bukkit.org/media/images/77/296/A_Skyblock.png)
 
 ## Maven repository
-````<dependency>
+```
+<dependency>
   <groupId>com.wasteofplastic</groupId>
   <artifactId>askyblock</artifactId>
   <version>3.0.0.8</version>
@@ -13,8 +14,7 @@
   <id>bintray-tastybento-maven-repo</id>
   <name>bintray</name>
   <url>http://dl.bintray.com/tastybento/maven-repo</url>
-</repository>
-`
+</repository>```
 
 
 ## Story
