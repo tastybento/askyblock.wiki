@@ -6,8 +6,7 @@
 <dependency>
   <groupId>com.wasteofplastic</groupId>
   <artifactId>askyblock</artifactId>
-  <version>3.0.0.8</version>
-  <type>pom</type>
+  <version>3.0.1</version>
 </dependency>
 
 <repository>
