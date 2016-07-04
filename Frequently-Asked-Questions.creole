@@ -7,6 +7,9 @@ This is usually caused by another misbehaving plugin. Look for plugins that show
 === How can I put the island level in chat? ===
 Add {ISLAND_LEVEL} to the chat prefix in your chat plugin.
 
+=== Monster/spawn eggs don't work any more ===
+Did you upgrade from an old version? Your .yml files are probably out of date. Monster eggs (or spawn eggs) must be defined by name now not number, so use MONSTER_EGG:COW, MONSTER_EGG:ZOMBIE, etc.
+
 === Challenge commands do not work! ===
 If you are testing as Op or have the permission askyblock.* or *, make sure you explicitly deny the permission askyblock.command.challengeexempt.
 
