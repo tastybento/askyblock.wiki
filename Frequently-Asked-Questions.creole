@@ -397,3 +397,40 @@ There are two ways - a complete reset, and a reset where you keep your config fi
 
 === **/asadmin spy** says Unknown command! ===
 In order to use team chat spying, Team chat has to be enabled in the config.yml and the player/mod has to have the **askyblock.mod.spy** permission as well.
+
+=== What does nextsection mean in controlpanel.yml? ===
+This enables you to have icons open up next panels. You can use it to make decision trees or submenus. Here's an example:
+
+```
+default:
+  panelname: '&1Commands'
+  buttons:
+    0:
+      material: GRASS
+      description: 'Go to your island'
+      command: '[island] go'
+      nextsection: ''
+    1:
+      material: LAVA_BUCKET
+      description: 'Go to next menu'
+      command: ''
+      nextsection: '&2Next'
+next:
+  panelname: '&2Next'
+  buttons:
+    0:
+      material: SKULL_ITEM
+      description: 'List team members'
+      command: '[island] team'
+      nextsection:
+    1:
+      material: BED
+      description: 'Set your home here'
+      command: '[island] sethome'
+      nextsection:
+    2:
+      material: ACACIA_STAIRS
+      description: 'Island level'
+      command: '[island] level'
+      nextsection:
+`
