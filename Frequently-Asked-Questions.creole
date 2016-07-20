@@ -401,7 +401,7 @@ In order to use team chat spying, Team chat has to be enabled in the config.yml 
 === What does nextsection mean in controlpanel.yml? ===
 This enables you to have icons open up next panels. You can use it to make decision trees or submenus. Here's an example:
 
-```
+{{{
 default:
   panelname: '&1Commands'
   buttons:
@@ -433,4 +433,4 @@ next:
       description: 'Island level'
       command: '[island] level'
       nextsection:
-`
+}}}
