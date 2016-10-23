@@ -5,7 +5,9 @@ Here is a list of frequently asked questions and answers. Feel free to add quest
 No, not anymore.
 
 === Is there an API? ===
-Yes! Here's the link to the JavaDocs: [[http://tastybento.github.io/askyblock/|link to the JavaDocs]]. 
+Yes! Here's the link to the JavaDocs: [[http://tastybento.github.io/askyblock/|link to the JavaDocs]]. Example plugin that uses the API:
+https://github.com/tastybento/ASkyBlockLevel
+Have fun!
 
 === How do I disable the minishop? ===
 Use permissions. Make sure players have the negative permission -askyblock.island.minishop. i.e., with PEX, /pex group default add -askyblock.island.minishop. /pex reload.
