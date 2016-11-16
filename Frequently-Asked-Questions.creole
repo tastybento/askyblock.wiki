@@ -7,6 +7,21 @@ No, not anymore.
 === I use DeluxeChat and the team chat is being shown to everyone ===
 Sorry, it's an incompatibility with DeluxeChat. To fix it would require rewriting code just to interact with DeluxeChat's API. If someone can do that I'll accept the change, but until then it doesn't work.
 
+=== Is is possible to run ASkyBlock and AcidIsland on the same server? ===
+Yes, but you will have to use different commands for each:
+
+AcidIsland:
+* /ai - the main player command
+* /aic - for AcidIsland Challenges
+* /acid - for the admin command
+
+ASkyBlock:
+* /island or /is - for the main player command
+* /asc - for challenges
+* /asadmin - for Admin command
+
+Note, that /c may work for either of the plugins - it depends which get's loaded first, so it may be different on each server.
+
 === Is there an API? ===
 Yes! Here's the link to the JavaDocs: [[http://tastybento.github.io/askyblock/|link to the JavaDocs]]. Example plugin that uses the API:
 https://github.com/tastybento/ASkyBlockLevel
