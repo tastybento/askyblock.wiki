@@ -250,6 +250,9 @@ If you are running AcidIsland, just change ASkyBlock to AcidIsland.
 # Customize your spawn island
 # You should be done!
 
+=== The changed the nether to island/regular nether but I still see the old nether ===
+You need to fully delete the old nether world. Stop the server, delete the ASkyBlock_nether folder (or whatever you called the world) and then restart the server.
+
 === Can I customize the start islands? ===
 I want to use a different schematic.
 ==== Answer ====
