@@ -163,6 +163,14 @@ Potion Types are here:
 
 https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
 
+=== How can I set the player's spawn position on the custom island? ===
+==== Answer ====
+Place a SPONGE block where you want the player to spawn, then make sure this line is in the section for your island in the schematicsection of config.yml:
+
+spawnblock: SPONGE
+
+Read the comments in the default extrahard schematic for an example. The block does not need to be a sponge, but there should only be one of them in the schematic.
+
 === Help! Nothing is protected on the islands! ===
 Players can go to other islands and destroy items, open chests, everything!
 ==== Answer ====
