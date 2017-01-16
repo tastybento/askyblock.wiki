@@ -19,6 +19,9 @@ ASkyBlock:
 
 Note, that /c may work for either of the plugins - it depends which get's loaded first, so it may be different on each server.
 
+=== How do you disable the death penalty for island levels? ===
+Edit the blockvalues.yml file. The setting is in there.
+
 === Is there an API? ===
 Yes! Here's the link to the JavaDocs: http://tastybento.github.io/askyblock/. Example plugin that uses the API:
 https://github.com/tastybento/ASkyBlockLevel
