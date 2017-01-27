@@ -1,12 +1,10 @@
 # A SkyBlock
-![](http://dev.bukkit.org/media/images/77/296/A_Skyblock.png)
-
 ## Maven repository
 ```
 <dependency>
   <groupId>com.wasteofplastic</groupId>
   <artifactId>askyblock</artifactId>
-  <version>3.0.1</version>
+  <version>3.0.5.4</version>
 </dependency>
 
 <repository>
