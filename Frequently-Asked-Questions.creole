@@ -8,7 +8,7 @@ No, not anymore.
 Yes, but you will have to use different commands for each:
 
 AcidIsland:
-* /ai or /is - the main player command
+* /ai  - the main player command
 * /aic - for AcidIsland Challenges
 * /acid - for the admin command
 
