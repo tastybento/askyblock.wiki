@@ -4,6 +4,9 @@ Here is a list of frequently asked questions and answers. Feel free to add quest
 === Do you do custom work for $'s? ===
 No, not anymore.
 
+=== Visitors can break blocks on islands! ===
+Likely your permissions are wrong. Make sure you haven't given players askyblock.* permission. 
+
 === I changed an island setting in config.yml, but it doesn't change on people's islands! ===
 After you change a setting in the config.yml, you need to reset everyone's setting in the game (just changing it in config.yml doesn't change previously set island settings).
 
