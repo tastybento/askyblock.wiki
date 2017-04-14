@@ -4,6 +4,10 @@ Here is a list of frequently asked questions and answers. Feel free to add quest
 === Do you do custom work for $'s? ===
 No, not anymore.
 
+=== I changed the island protection range using permissions, but it didn't change! ===
+Players will get the new range when they log in. For team members, only the leader's permission counts. 
+The permission for range is **askyblock.island.range.X** where X is a number.
+
 === Visitors can break blocks on islands! ===
 Likely your permissions are wrong. Make sure you haven't given players askyblock.* permission. 
 
