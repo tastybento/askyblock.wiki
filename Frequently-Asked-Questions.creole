@@ -28,6 +28,9 @@ flag options:
 all, ACID_DAMAGE, ANVIL, ARMOR_STAND, BEACON, BED, BREAK_BLOCKS, BREEDING, BREWING, BUCKET, COLLECT_LAVA, COLLECT_WATER, CHEST, CHORUS_FRUIT, CRAFTING, CREEPER_PAIN, CROP_TRAMPLE, DOOR, EGGS, ENCHANTING, ENDER_PEARL, ENTER_EXIT_MESSAGES, FIRE, FIRE_EXTINGUISH, FIRE_SPREAD, FURNACE, GATE, HORSE_INVENTORY, HORSE_RIDING, HURT_MOBS, HURT_MONSTERS, LEASH, LEVER_BUTTON, MILKING, MOB_SPAWN, MONSTER_SPAWN, MUSIC, NETHER_PVP, PLACE_BLOCKS, PORTAL, PRESSURE_PLATE, PVP, REDSTONE, SPAWN_EGGS, SHEARING, VILLAGER_TRADING, VISITOR_ITEM_DROP, VISITOR_ITEM_PICKUP
 ```
 
+=== When someone dies, he respawn in the void, how i can fix it? ===
+Set a server spawn point, e.g. by using Essentials Spawn. OR set a world spawn point, e.g., by using Multiverse /mv setspawn, OR create an island spawn, /asadmin setspawn, OR have players respawn back on their islands - set  respawnonisland: true in config.yml.
+
 === Is is possible to run ASkyBlock and AcidIsland on the same server? ===
 Yes, but you will have to use different commands for each:
 
