@@ -1,6 +1,8 @@
 == FAQ ==
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
+NOTE: This FAQ is for ASkyBlock but AcidIsland uses the same codebase. Just change /asadmin to /acid for admin commands.
+
 === Do you do custom work for $'s? ===
 No, not anymore.
 
