@@ -5,7 +5,7 @@
   <groupId>com.wasteofplastic</groupId>
   <artifactId>askyblock</artifactId>
   # For the version, use the latest version available
-  <version>3.0.6.4</version>
+  <version>3.0.6.9</version>
 </dependency>
 
 <repository>
