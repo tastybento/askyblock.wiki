@@ -36,12 +36,12 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 * Based on my [AcidIsland plugin](http://dev.bukkit.org/bukkit-plugins/acidisland/) - try that too if your players want another challenge!
 
 ##Set Up and Installation
-###Required Plugins
+### Required Plugins
 
 * Vault - [make sure you are running the latest version](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/)!
 * An economy of some kind, e.g. Essentials, etc. - if you have more than one world, run a multi-world economy like Miconomy or use MultiWorldMoney
 
-###Recommended Plugins
+### Recommended Plugins
 
 * Essentials Spawn so you can set the spawn position
 * MultiverseCore - so you can manage multiple worlds
@@ -51,7 +51,7 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 * MultiWorldMoney to keep money separate among worlds
 * [Greenhouses](http://dev.bukkit.org/bukkit-plugins/greenhouses/) - enables players to build biome greenhouses for biome farming!
 
-###Installation and Configuration
+### Installation and Configuration
 For upgrading, see release notes.
 
 * Download the plugin (ASkyBlock.jar) and other mandatory plugins.
@@ -83,8 +83,8 @@ Some recommendations to improve game play:
 * Note: A Skyblock has island protection options, including explosion prevention.
 * Make a spawn. (Convert an island to a spawn point using /asadmin setspawn)
 
-##Commands
-###Player Commands
+## Commands
+### Player Commands
 A Skyblock accepts the following commands that can be **/island**, **/as** or **/is**:
 
 * **/island** - generates a new island or teleports the player to their island, home location or the team island (Note this can also be set to open up the control panel GUI instead)
@@ -101,7 +101,7 @@ A Skyblock accepts the following commands that can be **/island**, **/as** or **
 * **/island biomes** - opens up the biomes GUI
 * **/island lock** - locks/unlocks an island so visitors cannot enter it.
 
-###Team-related Commands
+### Team-related Commands
 
 * **/island invite** - Invite a player to join your team. You can only invite one person at a time.
 * **/island accept** or **reject** - Accepts or rejects an invite. If a player has an island already and accepts, the island will be deleted.
@@ -110,7 +110,7 @@ A Skyblock accepts the following commands that can be **/island**, **/as** or **
 * **/island kick &lt;name&gt;** or **remove &lt;name&gt;** - only available for the island owner or leader - removes a team member. If the player is online, all their inventory will drop and they will be sent to spawn. If they are offline, they will get a message when they log in that they have been kicked.
 * **/island makeleader &lt;name&gt;** - Transfers ownership to a team member. Can only be issued by the leader.
 
-###Coop Commands
+### Coop Commands
 
 * **/island coop &lt;player&gt;** - Give a player coop status (full access) to your island until you leave or expel them.
 * **/island expel &lt;player&gt;** - Force a player from your island, and remove their coop status if they have it
@@ -121,10 +121,10 @@ A Skyblock accepts the following commands that can be **/island**, **/as** or **
 * **/challenge** - Shows the GUI for challenges available to the player.
 * **/challenge complete** or **c** - attempts to complete a challenge, or just click in the GUI
 
-###Admin Commands
+### Admin Commands
 Access via **/asadmin** command:
 
-####Console And Game Available Commands
+#### Console And Game Available Commands
 
 * **/is level &lt;player&gt;** - forces a level calculation of a player's island - must be Op.
 * **/asadmin reload** - reloads all the configuration files. Use this if you have edited the .yml files.
@@ -137,13 +137,13 @@ Access via **/asadmin** command:
 * **/asadmin topten** - Regenerates the top ten list if it is out of sync - this runs through all player files and finds out the island levels from them. It will not recalculate island levels - this command should never need to be run. Recommend to run /is level &lt;player&gt; instead.
 * **/asadmin unregister &lt;player&gt;** - removes the player from the island without deleting the island blocks
 
-####Game-only command
+#### Game-only command
 
 * **/asadmin register &lt;player&gt;** - Registers the closest island to **&lt;player&gt;**. To use, go to an island and execute the command. You should never need this command.
 * **/asadmin setspawn** - Converts the nearest island to a spawn point that has special rules and protections. Change spawn.yml to set them.
 * **/asadmin tp &lt;player&gt;** - teleport to a player's island
 
-##Permissions
+## Permissions
 Regular players should typically be given the following:
 
 * `askyblock.island.*`
@@ -295,7 +295,7 @@ Full list:
             default: op
 ```
 
-##Welcome Warp Signs
+## Welcome Warp Signs
 Welcome Warp Signs are an easy way for players to make warps. Each player can generate only one warp. They create a warp by placing a sign with the first line [WELCOME] on it. If the warp creation is successful, that line will become green. If there is a problem, it will become red.
 
 **[If you want Welcome Warp Signs for other worlds or just as a stand alone plugin - [download it here](http://dev.bukkit.org/bukkit-plugins/welcome-warp-signs/)]**
@@ -308,12 +308,12 @@ The other lines on the sign can say anything the player wants.
 
 The safety of a warp is checked to a certain extent, but it's possible for players to create traps with warp signs. This may or may not be okay with the server admin, but can be interpreted as being part of the game.
 
-##Developer API
+## Developer API
 [Java Docs are here](http://tastybento.github.io/askyblock/)
 
-##To Do
+## To Do
 
 [See the list here and vote!](http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/?type=e)
 
-##Problems or New Feature Ideas?
+## Problems or New Feature Ideas?
 [Please check here](http://dev.bukkit.org/bukkit-plugins/skyblock/tickets/) to see if this problem or idea is already posted. If not, [post a ticket here](http://dev.bukkit.org/bukkit-plugins/skyblock/create-ticket/) so it can be tracked or on GitHub.
