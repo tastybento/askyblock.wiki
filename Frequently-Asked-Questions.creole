@@ -20,8 +20,11 @@ When updating to 3.0.6+, sometime the previous settings do not update and the de
 Players will get the new range when they log in next time. For team members, only the leader's permission counts. 
 The permission for range is **askyblock.island.range.X** where X is a number.
 
+=== I keep dying! I respawn in the void and die again! ===
+Set your server's respawn point or world's spawn point. You can do that with plugins like Essentials Spawn, or Multiverse. Also, you can set ASkyBlock to respawn players on their own island in config.yml.
+
 === The world is full of islands and I cannot add any more! ===
-You muse have set the island limit in config.yml. Change it!
+You must have set the island limit in config.yml. Change it!
 
 === Visitors can break blocks on islands! ===
 Likely your permissions are wrong. Make sure you haven't given players askyblock.* permission. 
