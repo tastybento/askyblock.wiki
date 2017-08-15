@@ -72,7 +72,7 @@ Have fun!
 === How do I disable the minishop? ===
 Use permissions. Make sure players have the negative permission -askyblock.island.minishop. i.e., with PEX, /pex group default add -askyblock.island.minishop. /pex reload.
 
-=== I can take the items out of the challenges/settings/control GUIs! Why? ===
+=== I can take the items/heads out of the challenges/settings/control/warps GUIs! Why? ===
 This is usually caused by another misbehaving plugin. Look for plugins that show GUIs or chest inventories and remove them one by one until you find the culprit. Then don't use it because it's badly written.
 
 === I have control panel set to true in config.yml but players do not see it when they do /island and just get teleported to their island ===
