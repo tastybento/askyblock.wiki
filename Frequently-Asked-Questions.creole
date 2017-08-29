@@ -7,6 +7,10 @@ NOTE: This FAQ is for ASkyBlock but AcidIsland uses the same codebase. Just chan
 No. ASkyBlock is only accepting bug reports now. New feature requests should go to the BSkyBlock project:
 https://github.com/tastybento/bskyblock/issues
 
+=== When I upload ASkyBlock to my plugins folder and start the server, nothing happens! ===
+You forgot to install Vault.
+Read the console logs carefully.
+
 === When I do /is it says "This Warp is Not Safe Right Now. Try Again Later." What Is Wrong? ===
 There is no safe spot to teleport you to on the island. This could be because the server crashed and never saved the blocks for the island. Use /asadmin delete (name of player) to enable them to restart.
 
