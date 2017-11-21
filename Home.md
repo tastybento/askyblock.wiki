@@ -1,11 +1,14 @@
 # A SkyBlock
 ## Maven repository
+
+Check the [repo](http://dl.bintray.com/tastybento/maven-repo/com/wasteofplastic/askyblock/) for the latest version. It'll be different to this one.
+
 ```
 <dependency>
   <groupId>com.wasteofplastic</groupId>
   <artifactId>askyblock</artifactId>
   # For the version, use the latest version available
-  <version>3.0.6.9</version>
+  <version>3.0.8.2</version>
 </dependency>
 
 <repository>
