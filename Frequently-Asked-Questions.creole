@@ -17,6 +17,9 @@ There is no safe spot to teleport you to on the island. This could be because th
 === Do you do custom work for $'s? ===
 No, not anymore.
 
+=== Can I advertise on your site? I'll pay! ===
+No.
+
 === After updating, mobs and animals don't spawn! ===
 When updating to 3.0.6+, sometime the previous settings do not update and the default is false. Do **/asadmin settingsreset all** or if you just want to reset the monster and mob settings specifically, do **/asadmin settingsreset MOB_SPAWN** and **/asadmin settingsreset MONSTER_SPAWN**. That should fix the issue.
 
