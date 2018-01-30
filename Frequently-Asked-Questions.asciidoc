@@ -1,18 +1,28 @@
-== FAQ ==
+= FAQ
+:toc:
+:toc-placement: preamble
+
 Here is a list of frequently asked questions and answers. Feel free to add questions and answers to this Wiki!
 
 NOTE: This FAQ is for ASkyBlock but AcidIsland uses the same codebase. Just change /asadmin to /acid for admin commands.
+
 
 === Can I make a feature request for ASkyBlock? ===
 No. ASkyBlock is only accepting bug reports now. New feature requests should go to the BSkyBlock project:
 https://github.com/tastybento/bskyblock/issues
 
+=== I get a lot of lag from ASkyBlock! ===
+Actually, the lag is due to your very successful ASkyBlock World! The plugin rarely creates any lag over 1% on a server. The ASkyBlock World can lag usually from a lot of entities in the ASkyBlock world, especially HOPPERS.
+
+Take a timings report and look at it to see what is happening. If you have thousands of entities, then most likely you have players with a large number of hoppers, big farms or mob grinders. You can set a limit of breeding in the config and use other plugins to reduce entities. There are many settings in the config.yml that you can set to limit hoppers, villagers and animals on islands.
+
+Unfortunately, if you want to fix a badly lagging server because of hoppers (I see this a lot), you only have one choice - destroy the hoppers. There are some servers that try to make hoppers lag less (Paper or Taco), but fundamentally, hoppers lag a lot.
+
+Before you get to this bad situation, you need to realize that in SkyBlock the most valuable item is not diamonds, it is iron. Make iron very, very rare and expensive. Make it very difficult to make an iron farm, for example, limit the number of villagers. You can give players many many diamonds, but never give them iron. Do not reward donors with iron. You can also offer a bounty for buying iron at your store. Maybe offer 1 diamond for each iron. Also, limit hoppers to a small number per island, maybe 4 or 5. That will help a lot.
+
 === When I upload ASkyBlock to my plugins folder and start the server, nothing happens! ===
 You forgot to install Vault.
 Read the console logs carefully.
-
-=== When I do /is it says "This Warp is Not Safe Right Now. Try Again Later." What Is Wrong? ===
-There is no safe spot to teleport you to on the island. This could be because the server crashed and never saved the blocks for the island. Use /asadmin delete (name of player) to enable them to restart.
 
 === Do you do custom work for $'s? ===
 No, not anymore.
@@ -79,17 +89,21 @@ Have fun!
 === How do I disable the minishop? ===
 Use permissions. Make sure players have the negative permission -askyblock.island.minishop. i.e., with PEX, /pex group default add -askyblock.island.minishop. /pex reload.
 
-=== I can take the items/heads out of the challenges/settings/control/warps GUIs! Why? ===
+=== Players can take the items/heads out of the challenges/settings/control/warps GUIs! Help! ===
 This is usually caused by another misbehaving plugin. Look for plugins that show GUIs or chest inventories and remove them one by one until you find the culprit. Then don't use it because it's badly written.
+
+Players with a very long ping (>300ms) will also be able to grab heads into their inventory from the GUI but as soon as they try to place them the heads will disappear. They really do not have the head, it is just their client and the server are out of sync.
+
+The bottom line is that if players can place heads on their island, then another plugin is messing things up.
 
 === I have control panel set to true in config.yml but players do not see it when they do /island and just get teleported to their island ===
 Players can switch off the control panel using /is cp off. It may be that the default was off and now it is on. Players can switch it back on with /is cp on.
 
 === Players can use pistons to push blocks outside their island! ===
-Yes, they can. If you do not want this, set allowpistonpush to false in config.yml. Also, read the whole of config.yml so you know what settings are allowed or not by default.
+Yes, they can. If you do not want this, set *allowpistonpush* to false in config.yml. Also, read the whole of config.yml so you know what settings are allowed or not by default.
 
 === How can I put the island level in chat? ===
-Add {ISLAND_LEVEL} to the chat prefix in your chat plugin.
+Add {ISLAND_LEVEL} to the chat prefix in your chat plugin. However, there are 3rd party plugins that do a better job of placeholders now.
 
 === Monster/spawn eggs don't work any more ===
 Did you upgrade from an old version? Your .yml files are probably out of date. Monster eggs (or spawn eggs) must be defined by name now not number, so use MONSTER_EGG:COW, MONSTER_EGG:ZOMBIE, etc.
@@ -164,9 +178,9 @@ NOTE: it is case-sensitive!
 For V3.0.5 and before:
 Are you Op? There's a permission called **askyblock.excludetopten**. If you are Op, or have **askyblock.*** permission you have this and are excluded. To get back on the top ten, give yourself the negative permission, e.g., with PEX:
 
-{{{pex user <name> add -askyblock.excludetopten}}}
+    pex user <name> add -askyblock.excludetopten
 
-{{{pex reload}}}
+    pex reload
 
 For V3.0.5.1 and beyond:
 You do not have the permission **askyblock.intopten** or you have the negative permission **-askyblock.intopten**. Edit your permissions accordingly.
@@ -174,46 +188,37 @@ You do not have the permission **askyblock.intopten** or you have the negative p
 === Is there a way to limit the number of islands per world or server? ===
 Yes. Set it in the config.yml.
 
-
-
 === When the player changes their biome, it does not change ===
 The biome is updated when the server reloads chunks. Player and team members needs to log out or teleport elsewhere so the chunks will be unloaded and then reload when they return. All players in the area need to leave for the chunks to be unloaded and then reloaded by the server. Sorry, this is a server limitation...
 
 === When I do /is it says "This Warp is Not Safe Right Now. Try Again Later." What Is Wrong? ===
 It means that the plugin cannot find a safe spot for your teleport. The plugin tries //really hard// to find a safe place, so this error is quite serious. It is usually caused by one of 3 reasons:
 
-# You island has been removed somehow - maybe a creative player deleted all the blocks
-# Every spot is covered with lava or there really is not a safe spot - maybe griefing.
-# A bug - this is less likely, but it still can happen. There will usually be some kind of console log so file a ticket.
+* You island has been removed somehow - maybe a creative player deleted all the blocks
+* Every spot is covered with lava or there really is not a safe spot - maybe griefing.
+* A bug - this is less likely, but it still can happen. There will usually be some kind of console log so file a ticket.
 
 The best approach is for an admin to teleport to the island location and find out if the situation can be fixed. Admins can find the location by **/asadmin info (name of player)**. If there is a serious problem, delete the player using **/asadmin delete (name of player)**.
 
 === Pioneer Challenge Doesn't Work! ===
-Your player has collected all the items, but is told they don't have everything.
-==== Answer ====
-Make sure the player has **looked at the map**. An empty map won't work.
+Your player has collected all the items, but is told they don't have everything. Make sure the player has **looked at the map**. An empty map won't work.
 
 === How do you add items to the default chest? ===
-I want to change the default chest options.
-==== Answer ====
-Two ways are open to you: use a custom schematic, or set the items in the config.yml.
+I want to change the default chest options. Two ways are open to you: use a custom schematic, or set the items in the config.yml.
 
 Look at around line 200 of the config.yml for instructions. To use the schematic, put the items in a chest and save the schematic, then edit the schematicsection in config.yml to not use the default chest items.
 
 === How do I know what Materials I can use? ===
-==== Answer ====
 The list of possible Materials is here:
 
 https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 
 === How do I know what kind of Potions types I can use? ===
-==== Answer ====
 Potion Types are here:
 
 https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
 
 === How can I set the player's spawn position on the custom island? ===
-==== Answer ====
 Place a SPONGE block where you want the player to spawn, then make sure this line is in the section for your island in the schematicsection of config.yml:
 
 spawnblock: SPONGE
@@ -222,29 +227,22 @@ Read the comments in the default extrahard schematic for an example. The block d
 
 === Help! Nothing is protected on the islands! ===
 Players can go to other islands and destroy items, open chests, everything!
-==== Answer ====
 Your permissions are set incorrectly and players have the protection bypass permission (askyblock.mod.bypassprotect). This is typically because players have been given the **askyblock.* permission**.
 
-=== I know how to set permissions and that is not the problem ===
-==== Answer ====
+*I know how to set permissions and that is not the problem*
 99% of the time, permissions are the problem. Double check and then if you really think it's a bug, file a ticket.
 
 === I type /island and nothing happens ===
-It just says "/island help".
-====Answer====
-The plugin is disabled. Look for errors in your console log when the server started. The most likely reason the plugin is refusing to start is because it cannot register the world generator (what tells the server to make the world sky). Try to restart and if that does not fix the problem see below.
+It just says "/island help". The plugin is disabled. Look for errors in your console log when the server started. The most likely reason the plugin is refusing to start is because it cannot register the world generator (what tells the server to make the world sky). Try to restart and if that does not fix the problem see below.
 
 === The console says that plugin cannot start because it cannot register the generator with Multiverse ===
 You see an error in the console that says the ASkyBlock generator could not be registered.
-==== Answer ====
 This is usually caused by Multiverse. Make sure you are using the latest version of the Multiverse plugin. Older versions do not allow the generator to be set. You will see an error saying that.
 
 If that does not work, make sure you are actually shutting down your server and restarting instead of using reload. That will ensure ASkyBlock's generator is loaded and ready.
 
 === Help, all my players suddenly have no islands! ===
-When they type /island, they are given new islands!
-==== Answer ====
-You are most likely running the server in offline mode, whereas before you were online, or visa-versa.
+When they type /island, they are given new islands! You are most likely running the server in offline mode, whereas before you were online, or visa-versa.
 
 Set the server to the correct mode and restart.
 
@@ -253,17 +251,17 @@ ASkyBlock uses UUID's to identify players and online and offline UUID's are diff
 === How can you do the slime farmer challenge? ===
 Is the slime ball challenge possible? How would players get slime to spawn on their islands? Even with the swamp biomes players are having no luck.
 
-==== Answer ====
 Build down and make a platform that is lower than level 40. Slimes spawn every 10th chunk on average (chunk = 16x16 blocks) so make the platform as big as possible so that it covers at least 10 chunks. Cover it in torches so other mobs don't spawn. You may be lucky and find a slime spawning chunk immediately. If you really want to find them to convince yourself it's possible, then use a web site[[http://chunkbase.com/apps/slime-finder| like this one]] to find the exact location.
 
 === How do I set up my server so that ASkyBlock is the main world? ===
-# Start with a new server install (recommended)
-# Run the server like normal to set it up - it will created default worlds, i.e., world, world_nether, world_the_end
-# Stop the server
-# Copy in plugins that you need, e.g., Essentials, WorldEdit, PermissionsEx, and Vault 1.5.
-# Copy in ASkyBlock.jar to plugins folder
-# Edit server.properties to list ASkyBlock as the world, i.e., 'level-name=ASkyBlock'
-# Edit bukkit.yml to have this at the end (the spaces are VERY important to get right):
+. Start with a new server install (recommended)
+. Run the server like normal to set it up - it will created default worlds, i.e., world, world_nether, world_the_end
+. Stop the server
+. Copy in plugins that you need, e.g., Essentials, WorldEdit, PermissionsEx, and Vault 1.5.
+. Copy in ASkyBlock.jar to plugins folder
+. Edit server.properties to list ASkyBlock as the world, i.e., 'level-name=ASkyBlock'
+. Edit bukkit.yml to have this at the end (the spaces are VERY important to get right):
+
 ```
 worlds:
   ASkyBlock:
@@ -289,168 +287,34 @@ worlds:
   SkyBlockWorld_nether:
     generator: ASkyBlock
 ```
+
 If you are running AcidIsland, just change ASkyBlock to AcidIsland.
 
-# Delete world, world_nether, world_the_end worlds.
-# Run the server
-# Log in as an op player - You'll be floating in space in fly mode
-# Type /is to get an island
-# Type **/asadmin setspawn** to make it the spawn island. Also, recommend doing **/setspawn** (essentials spawn).
-# Customize your spawn island
-# You should be done!
+. Delete world, world_nether, world_the_end worlds.
+. Run the server
+. Log in as an op player - You'll be floating in space in fly mode
+. Type /is to get an island
+. Type **/asadmin setspawn** to make it the spawn island. Also, recommend doing **/setspawn** (essentials spawn).
+. Customize your spawn island
+. You should be done!
 
 === The changed the nether to island/regular nether but I still see the old nether ===
 You need to fully delete the old nether world. Stop the server, delete the ASkyBlock_nether folder (or whatever you called the world) and then restart the server.
 
 === Can I customize the start islands? ===
-I want to use a different schematic.
-==== Answer ====
 Yes. Just add schematics to the schematics folder and edit the section in config.yml called "scematicsection". The instructions are in there. 
-
-=== I get a lot of lag from ASkyBlock ===
-I'm getting lag.
-==== Answer ====
-Lag usually comes from 2 places:
-# A lot of entities in the ASkyBlock world
-# Use of a command
-
-Take a timings report and look at it to see what is happening. If you have thousands of entities, then most likely you have players with big farms or mob grinders. You can set a limit of breeding in the config and use other plugins to reduce entities. There are many settings in the config.yml that you can set to limit hoppers, villagers and animals on islands.
-
-If the problem is that a command is lagging, then file a ticket.
 
 === How is the island level calculated? ===
 The player's island is scanned and points added for each eligible block. The total is divided by 100 (configurable in blockvalues.yml) and rounded down to obtain the island level. Blocks must be actually placed on the island and not inside chests, other storage items or in the player's inventory to count.
 
 It is possible to give a multiplier bonus to any block below sea-level. This rewards under-water (acid) development, which is harder in AcidIsland.
 
-Default block values follow (see block values.yml for actual values as they may change over time due to game testing):
-=== Value 1 ===
-COBBLESTONE, 
-ACACIA STAIRS, 
-BIRCH WOOD STAIRS, 
-BED BLOCK, 
-WOOL, 
-CARPET, 
-COBBLESTONE STAIRS, 
-COBBLE WALL, 
-DARK OAK STAIRS, 
-DOUBLE STEP, 
-FENCE, 
-FENCE GATE, 
-GLOWSTONE, 
-GRAVEL, 
-HUGE MUSHROOM 1, 
-HUGE MUSHROOM 2, 
-JACK O LANTERN, 
-JUNGLE WOOD STAIRS, 
-LADDER, 
-LEVER, 
-LOG, 
-LOG 2, 
-NETHERRACK, 
-QUARTZ BLOCK, 
-QUARTZ STAIRS, 
-RAILS, 
-SANDSTONE STAIRS, 
-SIGN POST, 
-STAINED GLASS PANE, 
-SPRUCE WOOD STAIRS, 
-STEP, 
-STONE, 
-STONE BUTTON, 
-THIN GLASS, 
-WALL SIGN, 
-WOOD, 
-WOODEN DOOR, 
-WOOD BUTTON, 
-WOOD DOUBLE STEP, 
-WOOD PLATE, 
-WOOD STAIRS, 
-WOOD STEP, 
-WORKBENCH 
-===  2 Value === 
-BOAT, 
-CHEST, 
-CLAY, 
-DIRT, 
-ENDER STONE, 
-GLASS, 
-HARD CLAY, 
-HAY BLOCK, 
-ITEM FRAME, 
-MOSSY COBBLESTONE, 
-NETHER BRICK, 
-NETHER BRICK STAIRS, 
-NETHER FENCE, 
-PAINTING, 
-PISTON BASE, 
-PISTON STICKY BASE, 
-SMOOTH BRICK, 
-SMOOTH STAIRS, 
-SOIL, 
-SOUL SAND, 
-STAINED CLAY, 
-STAINED GLASS, 
-STONE PLATE
-===  5 Value === 
-BOOKSHELF, 
-BRICK STAIRS, 
-BRICK, 
-DIODE, 
-DIODE BLOCK OFF, 
-DIODE BLOCK ON, 
-DISPENSER, 
-DROPPER, 
-FLOWER POT, 
-GRASS, 
-ICE, 
-IRON DOOR BLOCK, 
-IRON FENCE, 
-IRON PLATE, 
-MYCEL, 
-PACKED ICE, 
-TNT, 
-TRAP DOOR
-===  10 Value === 
-BURNING FURNACE, 
-ACTIVATOR RAIL, 
-ANVIL, 
-CAULDRON, 
-DAYLIGHT DETECTOR, 
-DETECTOR RAIL, 
-EXPLOSIVE MINECART, 
-FURNACE, 
-HOPPER, 
-IRON BLOCK, 
-JUKEBOX, 
-LAPIS BLOCK, 
-MINECART, 
-NOTE BLOCK, 
-OBSIDIAN, 
-POWERED MINECART, 
-POWERED RAIL, 
-REDSTONE BLOCK, 
-SPONGE, 
-STORAGE MINECART, 
-TRAPPED CHEST
-===  20 Value === 
-BREWING STAND
-HOPPER MINECART
-===  100 Value === 
-BEACON
-===  150 Value === 
-DRAGON EGG, 
-EMERALD BLOCK, 
-ENDER CHEST, 
-GOLD BLOCK, 
-ENCHANTMENT TABLE
-===  300 Value === 
-DIAMOND BLOCK
+See block values.yml for actual values as they may change over time due to game testing
 
 === How do I give enchanted items to players as a challenge reward? ===
 
 Use the challenge command reward. For example, to give an enchanted book do this:
-**give [player] enchanted_book 1 403 {ench:[{id:<id>,lvl:<lvl>}]}**
+    give [player] enchanted_book 1 403 {ench:[{id:<id>,lvl:<lvl>}]}
 
 **Explanation:**
 * give : just the basic /give command
@@ -468,9 +332,9 @@ You can find the Enchantment id's [[http://www.minecraftforum.net/forums/minecra
 So let's say I want to give 1 x Protection III book.
 
 **Then use this:**
-give [player] enchanted_book 1 403 {ench:[{id:0,lvl:3}]}
+    give [player] enchanted_book 1 403 {ench:[{id:0,lvl:3}]}
 
-=== I start an island and I cannot break any blocks!===
+=== Players cannot build or break any blocks! ===
 Are you starting a world and the first island is at 0,0? Maybe spawn is being protected by your server or another plugin. Often the area immediately around spawn is protected. If you try to break blocks and you see no error message, this is what is happening. ASkyBlock or AcidIsland will say "Island protected". If you do not see that error, it is not this plugin stopping you.
 
 Quick fix: Set up a spawn elsewhere. Alternatively, edit server.properties and set spawn protection to zero.
@@ -479,20 +343,20 @@ Quick fix: Set up a spawn elsewhere. Alternatively, edit server.properties and s
 There are two ways - a complete reset, and a reset where you keep your config file.
 
 ==== Complete reset ====
-# Stop server
-# Delete the plugins/askyblock folder. Keep the plugin in the plugins folder.
-# Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
-# Restart
+. Stop server
+. Delete the plugins/askyblock folder. Keep the plugin in the plugins folder.
+. Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
+. Restart
 
 ==== Reset, but keeping config.yml ====
-# Stop server
-# Go to the ASkyBlock plugin folder (plugins/askyblock)
-# Delete the players folder.
-# Delete the islands.yml, messages.yml, topten.yml files
-# (Optional) delete the locale folder (if you made any changes to the locale files and want them gone)
-# (Optional) delete the schematics folder if you want to remove the schematics
-# Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
-# Restart
+. Stop server
+. Go to the ASkyBlock plugin folder (plugins/askyblock)
+. Delete the players folder.
+. Delete the islands.yml, messages.yml, topten.yml files
+. (Optional) delete the locale folder (if you made any changes to the locale files and want them gone)
+. (Optional) delete the schematics folder if you want to remove the schematics
+. Delete the world folders in your server folder, they are usually called ASkyBlock, and ASkyBlock_nether
+. Restart
 
 === **/asadmin spy** says Unknown command! ===
 In order to use team chat spying, Team chat has to be enabled in the config.yml and the player/mod has to have the **askyblock.mod.spy** permission as well.
@@ -500,7 +364,7 @@ In order to use team chat spying, Team chat has to be enabled in the config.yml 
 === What does nextsection mean in controlpanel.yml? ===
 This enables you to have icons open up next panels. You can use it to make decision trees or submenus. Here's an example:
 
-{{{
+```
 default:
   panelname: '&1Commands'
   buttons:
@@ -532,4 +396,4 @@ next:
       description: 'Island level'
       command: '[island] level'
       nextsection:
-}}}
+```
