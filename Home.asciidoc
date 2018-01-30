@@ -1,4 +1,6 @@
 # A SkyBlock
+:toc: right
+
 ## Maven repository
 
 Check the [repo](http://dl.bintray.com/tastybento/maven-repo/com/wasteofplastic/askyblock/) for the latest version. It'll be different to this one.
@@ -42,10 +44,10 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 ### Required Plugins
 
 * Vault - [make sure you are running the latest version](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/)!
-* An economy of some kind, e.g. Essentials, etc. - if you have more than one world, run a multi-world economy like Miconomy or use MultiWorldMoney
 
 ### Recommended Plugins
 
+* An economy of some kind, e.g. Essentials, etc. - if you have more than one world, run a multi-world economy like Miconomy or use MultiWorldMoney
 * Essentials Spawn so you can set the spawn position
 * MultiverseCore - so you can manage multiple worlds
 * QuickShop or some kind of chest shop plugin to enable players to trade - which is a major point of this game
@@ -57,30 +59,23 @@ You find yourself marooned on an island in the sky with just a cow and a chest o
 ### Installation and Configuration
 For upgrading, see release notes.
 
-* Download the plugin (ASkyBlock.jar) and other mandatory plugins.
-* Place into your plugins folder
-* Restart your server - this will make the config.yml file
-* Open the plugin/ASkyBlock folder.
-* Open up config.yml and adjust how you like. You *must* set the island distance. I recommend setting it to 200 blocks.
-* Start your server again
-* The plugin will make a folder called ASkyBlock and two worlds ASkyBlock and ASkyBlock_nether.
-* Permissions should be set by default, unless you use a permissions manager. In which case, [set up permissions](http://dev.bukkit.org/bukkit-plugins/skyblock/pages/permissions/).
-* Log in and type /island to start your island
+. Download the plugin (ASkyBlock.jar) and Vault plugin.
+. Place into your plugins folder
+. Restart your server - this will make the config.yml file
+. Stop the server
+. Open the plugin/ASkyBlock folder.
+. Open up config.yml and adjust how you like.
+. Start your server again
+. Log in and type /island to start your island
 
 (The next steps are optional)
-* [Set up your Island Guard settings.](http://dev.bukkit.org/bukkit-plugins/acidisland/pages/island-guard/)
-* Check challenges.yml and change if you like.
-* Use the new island-style nether (see config.yml)
-* Set up your spawn if you'd like to use A Skyblock spawn. Go to a location quite far from other islands and type **/asadmin setspawn**. Then create an island spawn in that location. Use **/asadmin info** in that area to tell you where the spawn coordinates are.
-* Install [Greenhouses](http://dev.bukkit.org/bukkit-plugins/greenhouses/) - a sister-plugin that enables players to make biome greenhouses (glasshouses).
-* Enter creative mode and build a nether portal on an island
-* Go through it to the Nether
-* In the nether, every player arrives at the same portal, so check that it is reasonably sane. Players will not be able to change around it so you may want to edit blocks, build bridges, etc.
-* Set the Nether spawn protection radius in config.yml if required - Players cannot build or break blocks, dump lava, etc. in this area (default is probably okay)
+. Check challenges.yml and change if you like.
+. Set up your spawn if you'd like to use ASkyblock spawn. Go to a location quite far from other islands and type **/asadmin setspawn**. Then create an island spawn in that location.
 
 ### Admin Tips
-Some recommendations to improve game play:
+Some recommendations to improve game play and reduce lag:
 
+* Limit hoppers! They cause a lot of lag. Use config.yml settings to keep hoppers to a minimum. Do not give extra hoppers to donors. Hoppers are the #1 cause of lag!
 * Install a trading or chest shop plugin because going from one island to another is part of the fun!
 * Consider allowing creeper explosions and Enderman griefing. Some of the best servers have this on and are hard, but fun.
 * Note: A Skyblock has island protection options, including explosion prevention.
