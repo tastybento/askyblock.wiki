@@ -24,6 +24,17 @@ Before you get to this bad situation, you need to realize that in SkyBlock the m
 You forgot to install Vault.
 Read the console logs carefully.
 
+=== When players make an island, it says "Island Protected" and they can't do anything until they restart ===
+This usually means island cache file (islands.yml) and player files are out of sync. This can happen if the server crashes and doesn't save all the files. Try this:
+
+. Stop the server
+. Copy the ASkyBlock plugin folder to a backup just in case
+. Delete the file islands.yml
+. Restart - the islands.yml will be generated from the player files
+. If you had an ASkyBlock spawn, then you'll need to set it up again, so fly there and do /asadmin setspawn
+
+That should fix it. If not, look in the console log for errors.
+
 === Do you do custom work for $'s? ===
 No, not anymore.
 
