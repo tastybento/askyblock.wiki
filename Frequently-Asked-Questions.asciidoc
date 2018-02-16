@@ -35,6 +35,9 @@ This usually means island cache file (islands.yml) and player files are out of s
 
 That should fix it. If not, look in the console log for errors.
 
+== What is config.new.yml? ==
+config.new.yml is not used by the plugin - it is just there for your reference. When you upgrade, if there is a newer version of the config it is put into this config.new.yml file. You can then look at that file and merge the new settings into your current config.yml. It is recommended you do this so that you can decide what the new settings are. If you don't the default ones will be used, which may not be what you want.
+
 === Do you do custom work for $'s? ===
 No, not anymore.
 
