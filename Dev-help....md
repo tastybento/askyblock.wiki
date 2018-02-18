@@ -1,0 +1,1 @@
+Hey, I've been wondering if there is any way to turn off the titles when you go onto your island, I know it is for credit but I am making a games server that really doesn't need that... I will mention you on our website though, I do this will all plugin devs. I can recode the plugin and stuff just tell me which file or just plainly how to do it! Thak you
