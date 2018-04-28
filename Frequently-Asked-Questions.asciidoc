@@ -315,15 +315,36 @@ If you are running AcidIsland, just change ASkyBlock to AcidIsland.
 === The changed the nether to island/regular nether but I still see the old nether ===
 You need to fully delete the old nether world. Stop the server, delete the ASkyBlock_nether folder (or whatever you called the world) and then restart the server.
 
-=== Can I customize the start islands? ===
+=== Can I customize the start islands? Can I change the default schematic? Can I use my own schematics? ===
 Yes. Just add schematics to the schematics folder and edit the section in config.yml called "scematicsection". The instructions are in there. 
+
+A few things to note:
+
+. Use the original config.yml to start with - specifically the part at the end (from line 911 or so) called *schematicsection*. There's a copy here if you have messed up your version.
+. As this is YAML, spaces matter, so if you are using tabs, then your YAML is going to be messed up and default settings will be used.
+. When using a replacement schematic, make sure it has at least one bedrock block in it.
+
+Now, with the default config.yml, all you should have to do is go to the /ASkyBlock/schematics folder and delete the island.schematic file and paste in your alternative version.
+
+Then load up your server.
+
+Next do */asadmin reload* and see what it says. Hopefully, it should show that there are no errors loading the schematics.
+
+Now login and test it.
+
+After you have got that working, you can now play with the *schematicsection* in config.yml. But make sure you never delete the section that defines the default island. The heading is called *default:*. You can change the settings in that section, but you must always have a section called *default:*
 
 === How is the island level calculated? ===
 The player's island is scanned and points added for each eligible block. The total is divided by 100 (configurable in blockvalues.yml) and rounded down to obtain the island level. Blocks must be actually placed on the island and not inside chests, other storage items or in the player's inventory to count.
 
 It is possible to give a multiplier bonus to any block below sea-level. This rewards under-water (acid) development, which is harder in AcidIsland.
 
-See block values.yml for actual values as they may change over time due to game testing
+See block values.yml for actual values as they may change over time due to game testing.
+
+=== Can you calculate the level continuously? ===
+We've thought about this a lot and in theory yes, in practice no. The reason is that there are too many edge cases where blocks can be added or removed from the world and to track them all would be very tough. Other plugins can also have an affect on blocks, e.g., world edit. If you missed one, errors could eventually add up. For example, if a player could find a way to remove a block without detection and add it continuously, they could cheat. In the end, at some point you have to do a full island scan and just see what's there.
+
+If you want to "force" players to have their island level checked, you can set it to run once when they log in. This will keep island levels up to date for most active players.
 
 === How do I give enchanted items to players as a challenge reward? ===
 
