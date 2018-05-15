@@ -11,7 +11,7 @@ en-US | @Pokechu22
 es-ES | @XxCoolGamesxX & @Pokechu22
 fi-FI | -
 fr-FR | -
-hu-HU | https://github.com/montlikadani
+hu-HU | [@montlikadani](https://github.com/montlikadani)
 it-IT | -
 ko-KR | -
 nl-NL | @Danny & @Wqrld
