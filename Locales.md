@@ -5,9 +5,9 @@ Locale | Translator
 ------------ | -------------
 cs-CS | -
 da_DA | -
-de-De | @markusmarkusz 
+de-De | @markusmarkusz
 en-GB | -
-en-US | - @Pokechu22
+en-US | @Pokechu22
 es-ES | @XxCoolGamesxX & @Pokechu22
 fi-FI | -
 fr-FR | -
