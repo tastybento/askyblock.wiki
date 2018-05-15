@@ -1,5 +1,5 @@
 ## Locales & translators
-Main translators: @tastybento & @ Poslovitch
+Main translators: [@tastybento](https://github.com/tastybento) & [@Poslovitch](https://github.com/Poslovitch)
 
 Locale | Translator
 ------------ | -------------
