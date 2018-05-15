@@ -5,19 +5,19 @@ Locale | Translator
 ------------ | -------------
 cs-CS | -
 da_DA | -
-de-De | @markusmarkusz
+de-De | [@markusmarkusz](https://github.com/markusmarkusz)
 en-GB | -
-en-US | @Pokechu22
-es-ES | @XxCoolGamesxX & @Pokechu22
+en-US | [@Pokechu22](https://github.com/Pokechu22)
+es-ES | [@XxCoolGamesxX](https://github.com/XxCoolGamesxX) & [@Pokechu22](https://github.com/Pokechu22)
 fi-FI | -
 fr-FR | -
 hu-HU | [@montlikadani](https://github.com/montlikadani)
 it-IT | -
 ko-KR | -
-nl-NL | @Danny & @Wqrld
+nl-NL | [@Danny](https://github.com/Dkamps18) & [@Wqrld](https://github.com/Wqrld)
 pl-PL | -
 pt-BR | -
-ru-RU | @k-egor-smirnov & @SantaGitHub
+ru-RU | [@k-egor-smirnov](https://github.com/k-egor-smirnov) & @SantaGitHub
 sk-SK | -
 tr-TR | -
 vn-VN | @huynhqtienvtag
