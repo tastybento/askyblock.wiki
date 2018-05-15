@@ -1,6 +1,8 @@
 ## Locales & translators
 Main translators: [@tastybento](https://github.com/tastybento) & [@Poslovitch](https://github.com/Poslovitch)
 
+Locale files: https://github.com/tastybento/askyblock/tree/master/locale
+
 Locale | Translator
 ------------ | -------------
 cs-CS | -
