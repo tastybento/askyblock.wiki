@@ -48,6 +48,17 @@ That should fix it. If not, look in the console log for errors.
 === What is config.new.yml? ===
 config.new.yml is not used by the plugin - it is just there for your reference. When you upgrade, if there is a newer version of the config it is put into this config.new.yml file. You can then look at that file and merge the new settings into your current config.yml. It is recommended you do this so that you can decide what the new settings are. If you don't the default ones will be used, which may not be what you want.
 
+=== Is there an admin command to make a player a leader ===
+No. This is something we'll fix in BSkyBlock. The only way is to do it manually:
+
+. Fly to the island in question.
+. Find out the team members of the island (/asadmin info)
+. Kick each team member (/asadmin team kick <player>) from the team until only the leader is left
+. Unregister the owner from the island (/asadmin unregister <leader>)
+. Register the new owner to the island (/asadmin register <new owner>)
+. Add the previous team members to the team (/asadmim team add <player> <leader>)
+
+
 === Do you do custom work for $'s? ===
 No, not anymore.
 
