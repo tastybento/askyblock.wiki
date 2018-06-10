@@ -30,6 +30,9 @@ Unfortunately, if you want to fix a badly lagging server because of hoppers (I s
 
 Before you get to this bad situation, you need to realize that in SkyBlock the most valuable item is not diamonds, it is iron. Make iron very, very rare and expensive. Make it very difficult to make an iron farm, for example, limit the number of villagers. You can give players many many diamonds, but never give them iron. Do not reward donors with iron. You can also offer a bounty for buying iron at your store. Maybe offer 1 diamond for each iron. Also, limit hoppers to a small number per island, maybe 4 or 5. That will help a lot.
 
+=== Is there a permission to give players more hoppers or other limited entities? ===
+No. The purpose of limiting entities is to prevent lag. It is not a vanity restriction.
+
 === When I upload ASkyBlock to my plugins folder and start the server, nothing happens! ===
 You forgot to install Vault.
 Read the console logs carefully.
