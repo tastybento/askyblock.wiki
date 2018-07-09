@@ -446,3 +446,13 @@ next:
       command: '[island] level'
       nextsection:
 ```
+
+Note that nextsection MUST be the panelname, NOT the YAML section.
+
+=== Island level is negative. / What does leveHandicap mean in schematicsection? ===
+
+If your island level is negative, it maybe be because the initial island level was set wrong. In config.yml's schematicsection, you can use the levelHandicap setting to zero an island's setting (or allow it to start with a positive or negative level). Essentially, this value gets subtracted from the island level anytime a player calculates their level. It is stored persistently in the islands.yml file along with the player's island info. To "fix" issues like this, adjust the levelHandicap value and then reset the island. If you need to adjust the current island level setting, then you'll need to change the value in islands.yml while the server is shutdown. It is the last number on the line. For example, this island has a handicap of 3:
+
+```
+- 0:115:0:100:200:0764d8a9-9464-4961-84c7-3bb4e2c7f9dd:false:false:11000000000001101010100011000101111000100000111:PLAINS:3
+```
