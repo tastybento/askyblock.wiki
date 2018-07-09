@@ -7,7 +7,7 @@ Locale | Translator
 ------------ | -------------
 cs-CS | -
 da_DA | -
-de-De | [@markusmarkusz](https://github.com/markusmarkusz)
+de-De | [@markusmarkusz](https://github.com/markusmarkusz) & [@NotMyFault](https://github.com/N0tMyFaultOG)
 en-GB | -
 en-US | [@Pokechu22](https://github.com/Pokechu22)
 es-ES | [@XxCoolGamesxX](https://github.com/XxCoolGamesxX) & [@Pokechu22](https://github.com/Pokechu22)
