@@ -6,6 +6,8 @@ Here is a list of frequently asked questions and answers. Feel free to add quest
 
 NOTE: This FAQ is for ASkyBlock but AcidIsland uses the same codebase. Just change /asadmin to /acid for admin commands.
 
+=== Do you plan to update to 1.13? ===
+No. The plan is to transition to BSkyBlock.
 
 === Can I make a feature request for ASkyBlock? ===
 No. ASkyBlock is only accepting bug reports now. New feature requests should go to the BSkyBlock project:
